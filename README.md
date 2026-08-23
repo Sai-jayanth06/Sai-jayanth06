@@ -1,10 +1,12 @@
 <h1 align="center">Hi 👋, I'm Ranga Sai Jayanth</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=800&lines=Civil+Engineering+Student;Aspiring+Software+Developer;Exploring+Python+%26+Programming;Learning+Web+Development;Practicing+Data+Structures+%26+Algorithms;Building+My+Software+Journey+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=800&lines=Civil+Engineering+Student;Aspiring+Software+Developer;Learning+Python+%26+Programming;Exploring+Web+Development;Practicing+Data+Structures+%26+Algorithms;Building+My+Software+Journey+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sai-jayanth06&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
@@ -67,20 +69,39 @@
 ### 🔧 Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-`Git` · `GitHub` · `VS Code` · `Jupyter Notebook`
+`Git` · `GitHub` · `VS Code`
 
 ---
 
-## 📓 Learning Through Projects
+## 📚 Currently Learning
 
-I enjoy learning through hands-on practice and building projects that help me understand programming and software development concepts.
+- 🐍 Python
+- 💻 Programming Fundamentals
+- 🧩 Data Structures & Algorithms
+- 🌐 HTML & CSS
+- 🔧 Git & GitHub
+- 🧠 Problem Solving
+- 🏗️ Software Engineering
+- 🚀 Software Development
 
-### Areas I'm Exploring
+---
 
-- 🐍 Python programming
-- 💻 Software development
-- 🌐 Web development
-- 🧩 Data Structures
+## 🎯 My Learning Journey
+
+```text
+Civil Engineering
+        ↓
+Programming Fundamentals
+        ↓
+Python & Problem Solving
+        ↓
+Data Structures & Algorithms
+        ↓
+Web Development
+        ↓
+Software Development
+        ↓
+Real-World Software Projects 🚀
