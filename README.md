@@ -89,6 +89,17 @@
 
 ---
 
+Connect With Me
+
+<p align="center">  <a href="https://github.com/MahanandiRajiniYadav">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&"logoColor=white"/>
+  </a>  <a href="https://www.linkedin.com/in/ranga-sai-jayanth-6ba149342?utm_source=share_via&utm_content=profile&utm_medium=member_android
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>  <a href="mailto:rangasaijayanth@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a></p>---
+
+
 ## 🎯 My Learning Journey
 
 ```text
