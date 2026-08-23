@@ -1,16 +1,95 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ranga Sai Jayanth</h1>
 
-<!--
-**Sai-jayanth06/Sai-jayanth06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=800&lines=Civil+Engineering+Student;Aspiring+Software+Developer;Learning+Python+%26+Programming;Exploring+Web+Development;Practicing+Data+Structures+%26+Algorithms;Building+My+Software+Journey+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sai-jayanth06&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Civil Engineering student with a growing interest in Software Development
+- 💻 Exploring programming and software engineering
+- 🐍 Learning Python and strengthening programming fundamentals
+- 🌐 Interested in Web Development and software applications
+- 🧩 Practicing Data Structures and Algorithms
+- 🔍 Exploring different areas of the technology industry
+- 🚀 Working towards transitioning from Civil Engineering into the Software field
+- 🌱 Believe in learning through practice, projects and continuous improvement
+
+---
+
+## 💡 My Software Journey
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Development-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Web%20Development-1572B6?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA-FF6F00?style=for-the-badge"/>
+</p>
+
+- Software Development
+- Programming
+- Python
+- Web Development
+- Data Structures & Algorithms
+- Problem Solving
+- Git & GitHub
+- Exploring Software Engineering
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c" />
+</p>
+
+`Python` · `C` · `Programming Fundamentals`
+
+### 🌐 Web Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+`HTML` · `CSS`
+
+### 🔧 Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+`Git` · `GitHub` · `VS Code`
+
+### 🧩 Computer Science
+
+`Data Structures` · `Algorithms` · `Problem Solving` · `Programming Logic`
+
+---
+
+## 🚀 What I'm Building Towards
+
+My goal is to gradually transition from **Civil Engineering into Software Development** by building strong programming fundamentals and gaining practical experience.
+
+```text
+Civil Engineering
+        ↓
+Programming Fundamentals
+        ↓
+Python & Problem Solving
+        ↓
+Data Structures & Algorithms
+        ↓
+Web Development
+        ↓
+Software Development
+        ↓
+Real-World Software Projects 🚀
